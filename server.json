@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.maxcesxwins/fast-rust-trust",
+  "title": "fast-rust-trust",
+  "description": "Rewrite an app in Rust one piece at a time, checked against the original's recorded behavior.",
+  "repository": {
+    "url": "https://github.com/MAXCESxWINS/fast-rust-trust",
+    "source": "github"
+  },
+  "websiteUrl": "https://rustanything.ai",
+  "version": "6.3.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "rust-anything",
+      "version": "6.3.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}
